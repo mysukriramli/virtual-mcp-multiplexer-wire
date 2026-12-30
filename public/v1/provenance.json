@@ -2,5 +2,5 @@
   "generator": "virtual-mcp-multiplexer-wire",
   "runtime": "python-3.11",
   "scoring_engine": "lexical-semantic-ngram-v1",
-  "generated_at_utc": "2026-12-29T08:42:04.062251+00:00"
+  "generated_at_utc": "2026-12-30T08:20:20.751215+00:00"
 }
