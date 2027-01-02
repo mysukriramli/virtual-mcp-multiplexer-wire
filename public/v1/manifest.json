@@ -1,7 +1,7 @@
 {
   "wire": "virtual-mcp-multiplexer-wire",
   "schema_version": "1.0.0",
-  "generated_at": "2027-01-01T08:46:28.985225+00:00",
+  "generated_at": "2027-01-02T08:10:43.728985+00:00",
   "source_cursor": "mcp-dynamic-tool-multiplexer-v1",
   "freshness_slo_seconds": 86400,
   "artifacts": [
